@@ -7,11 +7,16 @@
 * [CV](#CV)
 * [Equipo utilizado](#Equipo)
 * [Enlaces](#Enlaces)
+* [Notas](#Notas)
 * [Licencia](#Licencia)
 
-## CV
+## CV - Lucía Leo García
 
-...
+Futura ingeniera en Sistemas Audiovisuales y Multimedia [_(ISAM)_](https://www.urjc.es/universidad/calidad/637-ingenieria-en-sistemas-audiovisuales-y-multimedia)
+
+* ### Idiomas
+
+1. Inglés: C1
 
 ## Equipo
 
@@ -27,6 +32,12 @@ Además se hace uso de herramientas como Visual Studio Code
 
 [Markdown](https://www.w3schools.io/file/markdown-introduction)
 
+## Notas
+
+|          | **P1**      | **P2**     | **P3**    | **P4**   |  **P5**  |
+|----------|-----------|--------|-------|-------|-------|
+| **Nota**     |     -     | -      | -     |  -    | -     |
+| **Nota Final**   |     -     | -      | -     | -     | -     |
 
 ## Licencia
 
