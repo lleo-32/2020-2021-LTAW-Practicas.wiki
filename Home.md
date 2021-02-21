@@ -1,6 +1,6 @@
 # Welcome to the 2020-2021-LTAW-Practicas wiki!
 
-![](https://github.com/lleo-32/2020-2021-LTAW-Practicas/blob/main/P0/portada.png)
+![](https://github.com/lleo-32/2020-2021-LTAW-Practicas/blob/main/P0/fotos-wiki/portada.png)
 
 # Contenidos
 
@@ -24,7 +24,7 @@ El equipo utilizado para la realización de las prácticas en un MacBook Pro.
 
 Además se hace uso de herramientas como Visual Studio Code
 
-![](https://github.com/lleo-32/2020-2021-LTAW-Practicas/blob/main/P0/logos.png)
+![](https://github.com/lleo-32/2020-2021-LTAW-Practicas/blob/main/P0/fotos-wiki/logos.png)
 
 ## Enlaces 
 
@@ -41,4 +41,4 @@ Además se hace uso de herramientas como Visual Studio Code
 
 ## Licencia
 
-![](https://github.com/lleo-32/2020-2021-LTAW-Practicas/blob/main/P0/licencia.png)
+![](https://github.com/lleo-32/2020-2021-LTAW-Practicas/blob/main/P0/fotos-wiki/licencia.png)
