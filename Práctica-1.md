@@ -10,7 +10,7 @@ La práctica cumple las siguientes especificaciones:
 
 ## Manual usuario
 
-1. Descargar los archivos de la **carpeta P1**
+1. Descargar los archivos de la **carpeta tienda**
 2. Lanzar el servidor **node.js**
 3. Abrir un navegador y copiar la URL **localhost:9000**
 4. Visualizar y navegar por la tienda. 
