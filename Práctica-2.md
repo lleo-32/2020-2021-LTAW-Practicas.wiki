@@ -11,6 +11,9 @@
 6. Desde la página principal puedes acceder a la clasificación de los productos (tradicionales, veganos y dulces) y dentro de las mismas encontrarás los productos en concreto para poder añadirlos al carrito también. 
 7. Para **procesar la compra** puedes usar los siguientes datos: **Dirección:** Calle de la calle, 10; **tarjeta:** 1234. 
 
+![](https://github.com/lleo-32/2020-2021-LTAW-Practicas/blob/main/P2/tienda/imagenes%20wiki/wikip2.png)
+![](https://github.com/lleo-32/2020-2021-LTAW-Practicas/blob/main/P2/tienda/imagenes%20wiki/wikip2.2.png)
+
 ## Documentación técnica 
 
 ### Front-end
