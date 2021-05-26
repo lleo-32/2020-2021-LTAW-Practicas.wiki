@@ -27,6 +27,7 @@
 
 3. Ejecuta **node chat-server.js** en Ła terminal
 4. Abre Firefox y copia **localhost:9000/chat.html**
+![](https://github.com/lleo-32/2020-2021-LTAW-Practicas/blob/main/P3/imagenes%20wiki/wiki-p3.png)
 5. ¡Listo para chatear!
 
 ## Documentación técnica 
